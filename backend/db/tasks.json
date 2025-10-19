@@ -1,0 +1,22 @@
+{
+  "courses": [
+    {
+      "id": "course-sample-1",
+      "name": "Contoh Mata Kuliah"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-sample-1",
+      "title": "Contoh Tugas",
+      "courseId": "course-sample-1",
+      "description": "Ini contoh tugas.",
+      "deadline": "2025-10-21T14:25:41.161440Z",
+      "remindDays": [
+        2,
+        1
+      ],
+      "notified": []
+    }
+  ]
+}
